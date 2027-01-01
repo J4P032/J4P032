@@ -12,14 +12,6 @@
 
 C, C++ and Rust Programmer (42 common Core completed)
 
-<p align="center"> 
-   <a href="https://youtube.com" target="_blank" rel="noreferrer">
-     <img src="https://youtube.com" alt="42 Curso" width="560" height="315"/>
-   </a> 
-</p>
-
-
-
 <p align="center">
   <a href="https://www.youtube.com/watch?v=bEyv1x0aSZA" target="_blank">
     <img

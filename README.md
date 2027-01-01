@@ -12,15 +12,12 @@
 
 C, C++ and Rust Programmer (42 common Core completed)
 
-<p align="center" width="300">
- <h3 align="center" style="color: #0366d6;">
-  3DArtist & Animator 1997-2024.  
-  <a href="https://github.com/J4P032/J4P032/blob/main/Resume_Javier_Rollon.pdf" style="color: #0366d6; text-decoration: underline;">Resume</a> 
-  or 
-  <a href="https://github.com/J4P032/J4P032/blob/main/Curriculum_Javier_Rollon.pdf" style="color: #0366d6; text-decoration: underline;">Curriculum</a> 
-</h3>
-
+<p align="center"> 
+   <a href="https://youtube.com" target="_blank" rel="noreferrer">
+     <img src="https://youtube.com" alt="42 Curso" width="560" height="315"/>
+   </a> 
 </p>
+
 
 <p align="center"> 
    <a href="https://www.youtube.com/watch?v=bEyv1x0aSZA" target="_blank" rel="noreferrer">

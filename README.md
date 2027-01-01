@@ -23,7 +23,7 @@ C, C++ and Rust Programmer (42 common Core completed)
 </p>
 
 <p align="center"> 
-   <a href="https://www.youtube.com/watch?v=RDZIQf7hkxo" target="_blank" rel="noreferrer"> <img src="https://img.youtube.com/vi/RDZIQf7hkxo/0.jpg" alt="cplusplus" width="560" height="400"/></a> 
+   <a href="https://www.youtube.com/watch?v=bEyv1x0aSZA" target="_blank" rel="noreferrer"> <img src="https://www.youtube.com/watch?v=bEyv1x0aSZA/0.jpg" alt="cplusplus" width="560" height="400"/></a> 
 </p>
 
 <table align="center">

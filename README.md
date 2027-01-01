@@ -17,7 +17,7 @@ C, C++ and Rust Programmer (42 common Core completed)
     <img
       src="https://img.youtube.com/vi/bEyv1x0aSZA/maxresdefault.jpg"
       alt="Ver vídeo en YouTube"
-      width="560"
+      width="800"
     />
   </a>
 </p>

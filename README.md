@@ -23,9 +23,10 @@ C, C++ and Rust Programmer (42 common Core completed)
 </p>
 
 <p align="center"> 
-   <a href="https://www.youtube.com/watch?v=bEyv1x0aSZA" target="_blank" rel="noreferrer"> <img src="https://www.youtube.com/watch?v=bEyv1x0aSZA/0.jpg" alt="cplusplus" width="560" height="400"/></a> 
+   <a href="https://www.youtube.com/watch?v=bEyv1x0aSZA" target="_blank" rel="noreferrer">
+     <img src="https://youtube.com" alt="42 Curso" width="560" height="315"/>
+   </a> 
 </p>
-
 <table align="center">
   <tr>
     <td><a href="https://www.autodesk.com/products/3ds-max/free-trial" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/J4P032/J4P032/main/iconos/3DStudio.jpg" alt="3dstudio" width="40" height="40"/></a></td>
